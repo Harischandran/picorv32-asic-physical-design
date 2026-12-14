@@ -1,0 +1,27 @@
+===== FUNCTIONAL CELL COMPARISON =====
+F01 instances: 9254
+F03 instances: 9254
+Added instances: 0
+Removed instances: 0
+Changed cell masters: 6
+Changed pin connections: 0
+
+===== CELL REPLACEMENTS =====
+_05965_         nor4_2               -> nor4_4
+_06392_         nor2_2               -> nor2_4
+_06458_         nor2_2               -> nor2_4
+_06559_         nor2_2               -> nor2_4
+_08457_         nor2_2               -> nor2_4
+input34         clkbuf_1             -> dlygate4sd2_1
+
+===== PORT AND ASSIGN COMPARISON =====
+Ports identical: True
+Assignments identical: True
+
+===== PHYSICAL-ONLY CELL COUNTS =====
+F01: {'decap_3': 1133, 'tapvpwrvgnd_1': 3114, 'diode_2': 7386, 'fill_1': 3567, 'decap_6': 1040, 'fill_2': 915, 'decap_8': 838, 'decap_4': 1034}
+F03: {'decap_3': 1132, 'tapvpwrvgnd_1': 3114, 'diode_2': 7386, 'fill_1': 3567, 'decap_6': 1038, 'fill_2': 915, 'decap_8': 837, 'decap_4': 1036}
+
+===== AUDIT RESULT =====
+PASS: Expected functional ECO changes only.
+Functional cell connectivity preserved.

@@ -1,0 +1,7 @@
+VCD info: dumpfile results/picorv32_F03_gls.vcd opened for output.
+Execution cycles: 51
+ADD result: 30
+LOAD result: 30
+SUB result: 10
+PASS: RV32I functional test
+testbench/tb_picorv32_gls.v:120: $finish called at 941629 (1ps)

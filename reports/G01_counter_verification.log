@@ -1,0 +1,64 @@
+
+===== COUNTERS64=1 CSR=3200 =====
+COUNTERS64: 1
+High CSR: 0xc80
+Execution cycles: 88
+Cycle sample 1: 5
+Cycle sample 2: 13
+Instruction sample 1: 4
+Instruction sample 2: 6
+Cycle delta: 8
+Instruction delta: 2
+Before high CSR: 0000005a
+High counter result: 00000000
+After high CSR: 0000005a
+PASS: 64-bit counter configuration
+testbench/tb_counters.v:186: $finish called at 1558271 (1ps)
+
+===== COUNTERS64=1 CSR=3202 =====
+COUNTERS64: 1
+High CSR: 0xc82
+Execution cycles: 88
+Cycle sample 1: 5
+Cycle sample 2: 13
+Instruction sample 1: 4
+Instruction sample 2: 6
+Cycle delta: 8
+Instruction delta: 2
+Before high CSR: 0000005a
+High counter result: 00000000
+After high CSR: 0000005a
+PASS: 64-bit counter configuration
+testbench/tb_counters.v:186: $finish called at 1558271 (1ps)
+
+===== COUNTERS64=0 CSR=3200 =====
+COUNTERS64: 0
+High CSR: 0xc80
+Execution cycles: 70
+Cycle sample 1: 5
+Cycle sample 2: 13
+Instruction sample 1: 4
+Instruction sample 2: 6
+Cycle delta: 8
+Instruction delta: 2
+Before high CSR: 0000005a
+High counter result: deadbeef
+After high CSR: 00000000
+PASS: 32-bit counter configuration
+testbench/tb_counters.v:186: $finish called at 1258283 (1ps)
+
+===== COUNTERS64=0 CSR=3202 =====
+COUNTERS64: 0
+High CSR: 0xc82
+Execution cycles: 70
+Cycle sample 1: 5
+Cycle sample 2: 13
+Instruction sample 1: 4
+Instruction sample 2: 6
+Cycle delta: 8
+Instruction delta: 2
+Before high CSR: 0000005a
+High counter result: deadbeef
+After high CSR: 00000000
+PASS: 32-bit counter configuration
+testbench/tb_counters.v:186: $finish called at 1258283 (1ps)

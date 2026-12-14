@@ -1,0 +1,18 @@
+{
+    "DESIGN_NAME": "picorv32",
+    "VERILOG_FILES": [
+        "dir::rtl/picorv32.v"
+    ],
+    "CLOCK_PORT": "clk",
+    "CLOCK_PERIOD": 16.666666667,
+    "FP_CORE_UTIL": 40,
+    "GRT_ANTENNA_MARGIN": 10,
+    "GRT_ANTENNA_ITERS": 3,
+    "RUN_HEURISTIC_DIODE_INSERTION": true,
+    "HEURISTIC_ANTENNA_THRESHOLD": 90,
+    "PNR_SDC_FILE": "dir::constraints/picorv32_integration_60MHz.sdc",
+    "SIGNOFF_SDC_FILE": "dir::constraints/picorv32_integration_60MHz.sdc",
+    "SYNTH_PARAMETERS": [
+        "ENABLE_COUNTERS64=0"
+    ]
+}

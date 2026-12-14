@@ -1,0 +1,7 @@
+VCD info: dumpfile results/picorv32_baseline.vcd opened for output.
+Execution cycles: 51
+ADD result: 30
+LOAD result: 30
+SUB result: 10
+PASS: RV32I functional test
+testbench/tb_picorv32.v:120: $finish called at 2260000 (1ps)

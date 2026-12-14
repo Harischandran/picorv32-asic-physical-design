@@ -1,0 +1,48 @@
+# OpenLane generated implementation databases
+/runs/
+/eco/
+/results/
+/layouts/
+/references/
+
+# Large physical design artifacts
+*.odb
+*.gds
+*.def
+*.spef
+*.sdf
+*.mag
+*.spice
+
+# Simulation artifacts
+*.vcd
+*.fst
+*.sim
+*.vvp
+*.gtkw
+*_sim
+
+# Generated console logs
+/reports/*_console.log
+
+# Python environments and cache
+__pycache__/
+*.pyc
+.venv/
+.venv-plot/
+venv/
+openlane-env/
+
+# Temporary archives
+*.zip
+*.tar
+*.tar.gz
+
+# Editor and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+*~
